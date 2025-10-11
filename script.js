@@ -284,7 +284,7 @@ document.getElementById("currentYear").textContent = new Date().getFullYear()
 // Media Configuration
 const mediaConfig = {
   // Hero Video - Replace public/hero-video.mp4 with your own video file
-  videoUrl: "public/hero-video.mp4",
+  videoUrl: "public/sauce.mp4",
 
   // Video Poster Image - Replace public/spices-pattern.jpg with your own poster image
   videoPoster: "public/spices-pattern.jpg",
