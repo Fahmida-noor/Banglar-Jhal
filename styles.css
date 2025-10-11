@@ -65,6 +65,13 @@ html {
   text-decoration: none;
 }
 
+.logo-image {
+  height: 2.5rem;
+  width: auto;
+  max-width: 8rem;
+  object-fit: contain;
+}
+
 .nav {
   display: none;
   gap: 2rem;
